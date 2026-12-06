@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Carry the rev2 Hot Take line to entry.txt exactly as written below.
 
-The line is the whole submission. This program does nothing to it:
+This single line is the entire submission, passed through untouched by the program:
 no wrapping, no trailing newline, no extra whitespace.
 """
 
